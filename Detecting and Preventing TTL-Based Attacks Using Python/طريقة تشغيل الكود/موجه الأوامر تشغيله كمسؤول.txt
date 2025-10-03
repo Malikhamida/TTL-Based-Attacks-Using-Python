@@ -1,0 +1,12 @@
+CMD:
+الخطوة واحد تشغيله كمسؤول-
+
+الخطوة اثنان نسخ ولصق هذا الكود داخله مع تغيير -
+UserName 
+ووضع اسم الجهاز الخاص بك
+
+الخطوة الأخيرة تشغيل-
+Mobile hotspot
+على جهاز الكمبيوتر 
+
+python "C:\Users\UserName\Desktop\Mobile hotspot\active_hotspot.py"
